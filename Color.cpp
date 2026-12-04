@@ -1,0 +1,1 @@
+// C++ file for color subclass
