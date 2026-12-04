@@ -11,7 +11,11 @@ Vector Vector::operator-(const Vector& other) const {
   return Vector(x - other.x, y - other.y, z - other.z); 
 }
 
-Vector
+Vector Vector::operator+(const Vector& other) const {
+  return Vector(x + other.x, y + other.y, z + other.z):
+}
+
+
 
 
 Vector Vector::operator*(double s) const {
@@ -22,4 +26,7 @@ Vector Vector: operator/(double s) const {
   return Vector(x / s, y / s, z / s); 
 }
 
+double Vector::magnitude() const {
+  return std::sqrt(dot(*this));
+}
 
