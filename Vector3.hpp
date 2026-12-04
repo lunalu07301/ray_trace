@@ -19,5 +19,12 @@ Vector operator-() const; //Negation
 Vector operator*(double s) const; //scalar multiplication component-wise
 Vector operator/(double s) const; //Dividing by a constant
 
+double dot(const Vector& other) const; //dot product
+double magnitude() const: //magnitude
+Vector projection(const Vector& other) const; //projection
+Vector reflection(const Vector& normal) const; //reflection 
+Vector normalize() const; //normalize 
+
+
 
 
