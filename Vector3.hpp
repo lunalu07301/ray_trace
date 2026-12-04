@@ -13,3 +13,7 @@ public:
 	Vector(Vector& vector);
 };
 
+Vector3 operator+(const Vector3& other) const; //Addition component-wise
+Vector3 operator-(const Vector3& other) const; //Subtraction component-wise
+Vector3 operator-() const; //Negation 
+
