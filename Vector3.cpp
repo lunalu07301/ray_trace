@@ -1,1 +1,6 @@
-// C++ file for vector class
+#include "Vector.h"
+
+#include <cmath>
+#include <ostream>
+
+Vector::VEctor(): x(0.0), y(0.0), z(0.0) {} 
