@@ -1,1 +1,4 @@
-// header for vector class 
+// header for vector class
+#pragma once
+#include <iosfwd>
+
